@@ -1,0 +1,39 @@
+/* ===== REMOVE ALL BORDER RADIUS (NO ROUND CORNERS) ===== */
+
+/* Global reset bo góc */
+* {
+  border-radius: 0 !important;
+}
+
+/* Các block chính */
+.hero,
+.image-frame,
+.section-card,
+.result-pill,
+.app-badge,
+button,
+input,
+textarea {
+  border-radius: 0 !important;
+}
+
+/* Buttons: phẳng, gọn */
+.btn-primary button,
+.btn-secondary button{
+  border-radius: 0 !important;
+  padding: 10px 14px !important;
+  min-height: 42px !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+/* Ảnh upload */
+.image-frame{
+  border-radius: 0 !important;
+}
+
+/* Pill kết quả: vẫn giữ dạng nhãn nhưng góc vuông */
+.result-pill{
+  border-radius: 0 !important;
+  padding: 6px 12px !important;
+}
